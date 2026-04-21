@@ -1,0 +1,48 @@
+
+Running 1 test using 1 worker
+
+[1A[2K[1/1] [chromium] › tests\tc01_register.spec.js:8:3 › Test Case 1: Register User › Register User with valid information
+[1A[2K  1) [chromium] › tests\tc01_register.spec.js:8:3 › Test Case 1: Register User › Register User with valid information 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoHaveText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator:  locator('h2[data-qa="account-created"]')
+    Expected: [32m"A[7mCCOUNT CREATED[27m!"[39m
+    Received: [31m"A[7mccount Created[27m!"[39m
+    Timeout:  5000ms
+
+    Call log:
+    [2m  - Expect "toHaveText" with timeout 5000ms[22m
+    [2m  - waiting for locator('h2[data-qa="account-created"]')[22m
+    [2m    9 × locator resolved to <h2 class="title text-center" data-qa="account-created">…</h2>[22m
+    [2m      - unexpected value "Account Created!"[22m
+
+
+       at ..\pages\SignupPage.js:71
+
+      69 |
+      70 |   async verifyAccountCreated() {
+    > 71 |     await expect(this.page.locator('h2[data-qa="account-created"]')).toHaveText('ACCOUNT CREATED!');
+         |                                                                      ^
+      72 |   }
+      73 |
+      74 |   async clickContinueAfterCreate() {
+        at SignupPage.verifyAccountCreated (D:\DATA\WORKS\ThuTrang\web-fa-playwright-jvs\pages\SignupPage.js:71:70)
+        at D:\DATA\WORKS\ThuTrang\web-fa-playwright-jvs\tests\tc01_register.spec.js:66:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tc01_register-Test-Case-1--0dd62-User-with-valid-information-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\tc01_register-Test-Case-1--0dd62-User-with-valid-information-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\tc01_register-Test-Case-1--0dd62-User-with-valid-information-chromium\error-context.md
+
+
+[1A[2K  1 failed
+    [chromium] › tests\tc01_register.spec.js:8:3 › Test Case 1: Register User › Register User with valid information 
+
+[36m  Serving HTML report at http://localhost:9323. Press Ctrl+C to quit.[39m
+Terminate batch job (Y/N)? 
