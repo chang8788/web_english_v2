@@ -15,7 +15,7 @@ module.exports = defineConfig({
 
   use: {
     /* Đặt base URL cố định để dễ quản lý */
-    baseURL: 'http://automationexercise.com',
+    baseURL: 'https://app.hhm.beauty',
     /* Thu lại trace nếu test fail */
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
