@@ -4,18 +4,24 @@ const { HomePage } = require('../pages/HomePage');
 // const { LoginPage } = require('../pages/LoginPage');
 // const { SignupPage } = require('../pages/SignupPage');
 
-test.describe('Test Case 1: Click menuThi', () => {
+test.describe('Testcase 1 - Solo', () => {
   test('Click menuThi', async ({ page }) => {
     const homePage = new HomePage(page);
 
     await homePage.goto();
-
-    // 3. Verify that home page is visible successfully
     await homePage.verifyHomePageIsVisible();
+    await page.waitForTimeout(2000);
 
-    // 4. Click on 'Signup / Login' button
     await homePage.clickMenuThi();
+    await page.waitForTimeout(2000);
 
-    await page.waitForTimeout(3000); // Tạm dừng 3 giây để nhìn
+    await homePage.clickButtonSpeakingExam();
+    await page.waitForTimeout(2000);
+
+    await homePage.clickButtonLuyenSolo();
+    await page.waitForTimeout(2000);
+
+    await homePage.clickButtonTiep();
+    await page.waitForTimeout(2000);
   });
 });
